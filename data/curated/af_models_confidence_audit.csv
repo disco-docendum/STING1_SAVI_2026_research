@@ -1,0 +1,10 @@
+Model_Name,Source,Model_Rank,Seed,pTM,ipTM,Ranking_Score,Has_Clash,N_Residues,Mean_pLDDT,pLDDT_gt90_pct,pLDDT_70_90_pct,pLDDT_50_70_pct,pLDDT_le50_pct
+AF-Q86WV6-F1-model_v6,AlphaFold DB (monomer),F1 (single),N/A,,,,,379,83.74,50.7,33.8,7.4,8.2
+sting1_aq_dimer,AlphaFold Server (AF3),model_0 (top of 5),67,0.8,0.79,0.88,0.0,758,81.03,27.3,55.4,9.1,8.2
+sting1_h72n_dimer,AlphaFold Server (AF3),model_0 (top of 5),67,0.79,0.78,0.88,0.0,758,80.74,25.3,57.0,9.1,8.6
+sting1_n154s_dimer,AlphaFold Server (AF3),model_0 (top of 5),67,0.79,0.78,0.87,0.0,758,80.59,24.7,57.9,8.6,8.8
+sting1_r281q_dimer,AlphaFold Server (AF3),model_0 (top of 5),67,0.8,0.79,0.88,0.0,758,81.1,29.4,53.4,8.8,8.3
+sting1_r281w_dimer,AlphaFold Server (AF3),model_0 (top of 5),67,0.8,0.79,0.88,0.0,758,80.77,27.7,54.9,8.8,8.6
+sting1_v155m_dimer,AlphaFold Server (AF3),model_0 (top of 5),67,0.79,0.77,0.87,0.0,758,80.51,23.7,58.8,8.4,9.0
+sting1_wt_dimer,AlphaFold Server (AF3),model_0 (top of 5),67,0.8,0.79,0.88,0.0,758,81.18,31.1,51.5,8.7,8.7
+sting1_wt_tetramer,AlphaFold Server (AF3),model_0 (top of 5),67,0.56,0.47,0.58,0.0,1516,73.64,0.0,76.1,13.2,10.8

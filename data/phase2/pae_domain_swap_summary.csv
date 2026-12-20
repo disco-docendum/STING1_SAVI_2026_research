@@ -1,0 +1,12 @@
+Model,Region_Pair,Mean_PAE_A,Median_PAE_A,AF3_WT_Contacts_4p5A,Exp_6NT5_Contacts_4p5A
+Monomer_AFDB,TM1(A) vs TM2-4(A) [intra],9.68,8.0,,
+Monomer_AFDB,TM1(A) vs Connector(A) [intra],7.36,5.5,,
+Monomer_AFDB,TM2-4(A) vs Connector(A) [intra],6.47,5.0,,
+AF3_WT_Dimer,TM1(A) vs TM2-4(A) [intra],10.5,8.1,11.0,0.0
+AF3_WT_Dimer,TM1(A) vs TM2-4(B) [inter-chain swap],8.92,7.0,56.0,27.0
+AF3_WT_Dimer,TM1(A) vs Connector(A) [intra],8.21,5.6,4.0,4.0
+AF3_WT_Dimer,TM1(A) vs Connector(B) [inter-chain],9.52,6.7,0.0,0.0
+AF3_WT_Dimer,CBD(A) vs CBD(B) [intra-dimer LBD],9.99,7.6,53.0,33.0
+AF3_WT_Dimer,TM2-4(A) vs CBD(A) [intra-chain TM-LBD],10.38,8.5,5.0,3.0
+AF3_WT_Tetramer,Closest intra-dimer CBD (ch0-ch1),13.87,12.5,,
+AF3_WT_Tetramer,Closest inter-dimer CBD (ch0-ch3),25.28,25.1,,

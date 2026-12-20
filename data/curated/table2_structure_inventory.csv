@@ -1,0 +1,6 @@
+ID,Type,Role,Method_or_Predictor,Resolution_A,Modeled_Residues,Release_or_Created,Revision_Date,DOI_or_PMID,Access_Date,Local_File
+AF-Q86WV6-F1,Predicted monomer (AFDB),Baseline monomer PAE blocks (Homework Part 1),AlphaFold DB v6,N/A (predicted),379,2025-08-01,N/A,10.1093/nar/gkab1061,2026-12-20,data/raw/afdb/AF-Q86WV6-F1-model_v6.cif
+6NT5,Experimental structure (cryo-EM),Apo full-length homodimer (inactive state),EM,4.1,584,2019-03-06,2024-03-20,DOI:10.1038/s41586-019-0998-5 | PMID:30842659,2026-12-20,data/raw/pdb/6NT5.cif
+7SII,Experimental structure (cryo-EM),Active homotetramer bound to cGAMP + Compound 53,EM,3.45,1286,2022-02-02,2024-06-05,DOI:10.1038/s41586-022-04559-7 | PMID:35388221,2026-12-20,data/raw/pdb/7SII.cif
+8GT6,Experimental structure (cryo-EM),Non-rotating active homodimer bound to agonist HB3089 (crossover preserved),EM,3.47,618,2022-12-28,2024-06-19,DOI:10.1038/s41421-022-00481-4 | PMID:36513640,2026-12-20,data/raw/pdb/8GT6.cif
+8FLM,Experimental structure (cryo-EM),High-res active oligomer bound to cGAMP + NVS-STG2 + C53,EM,2.9,1272,2023-11-01,2025-06-04,DOI:10.1038/s41589-023-01434-y | PMID:37828400,2026-12-20,data/raw/pdb/8FLM.cif

@@ -1,0 +1,15 @@
+PDB,Chain_1,Chain_2,Residue_Contacts_4p5A,Interface_Type
+6NT5,A,B,179,Intra-dimer
+7SII,A,B,281,Intra-dimer
+7SII,C,D,280,Intra-dimer
+7SII,A,C,38,Inter-dimer (oligomer)
+7SII,B,D,14,Inter-dimer (oligomer)
+7SII,A,D,12,Inter-dimer (oligomer)
+7SII,B,C,12,Inter-dimer (oligomer)
+8GT6,A,B,214,Intra-dimer
+8FLM,C,D,290,Intra-dimer
+8FLM,A,B,286,Intra-dimer
+8FLM,A,C,51,Inter-dimer (oligomer)
+8FLM,A,D,11,Inter-dimer (oligomer)
+8FLM,B,C,11,Inter-dimer (oligomer)
+8FLM,B,D,10,Inter-dimer (oligomer)

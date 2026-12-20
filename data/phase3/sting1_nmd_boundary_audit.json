@@ -1,0 +1,21 @@
+{
+  "transcript_id": "ENST00000330794.9",
+  "total_exons": 8,
+  "coding_exons": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "total_cds_bp_incl_stop": 1140,
+  "penultimate_coding_exon": 7,
+  "last_coding_exon": 8,
+  "last_exon_exon_junction_after_c_nt": 946,
+  "nmd_escape_start_55nt_rule_c_nt": 892,
+  "nmd_escape_start_50nt_rule_c_nt": 897,
+  "nmd_escape_start_55nt_rule_aa": 298,
+  "nmd_escape_start_50nt_rule_aa": 299,
+  "access_date": "2026-12-20"
+}

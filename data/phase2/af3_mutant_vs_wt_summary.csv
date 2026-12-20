@@ -1,0 +1,7 @@
+AF3_Model,Global_RMSD_vs_WT_A,TM_RMSD_vs_WT_A,Mean_Delta_pLDDT_All,Min_Delta_pLDDT_Pos,Min_Delta_pLDDT_Val,Max_CA_Shift_Core20_335_A,dPLDDT_N_term,dPLDDT_TM1,dPLDDT_TM2_TM4,dPLDDT_Connector,dPLDDT_CBD_LBD,dPLDDT_CTT
+sting1_aq_dimer,0.158,0.077,-0.15,342,-6.59,1.04,2.02,1.24,0.03,-0.59,-0.49,-0.21
+sting1_h72n_dimer,0.11,0.122,-0.44,72,-4.21,0.33,-1.62,-0.93,-0.99,-1.16,-0.13,0.28
+sting1_n154s_dimer,0.295,0.078,-0.59,152,-13.96,3.91,-0.38,-0.4,-0.8,-3.92,-0.45,0.61
+sting1_r281q_dimer,0.053,0.042,-0.08,376,-1.31,0.13,1.7,0.77,-0.12,-0.1,-0.23,-0.14
+sting1_r281w_dimer,0.072,0.057,-0.41,188,-2.39,0.29,-0.12,0.09,-0.29,-0.59,-0.57,-0.42
+sting1_v155m_dimer,0.345,0.192,-0.67,152,-12.87,3.8,-0.15,-0.78,-0.75,-3.05,-0.58,0.36

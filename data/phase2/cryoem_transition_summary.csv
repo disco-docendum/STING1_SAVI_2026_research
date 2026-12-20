@@ -1,0 +1,4 @@
+Transition,Ref_Dimer,Active_Dimer_Matched,TM_Core_45_135_RMSD_A,LBD_Rigid_Rotation_Angle_deg,LBD_Local_RMSD_155_335_A
+6NT5_to_7SII,A-B,B-A,1.74,173.3,3.53
+6NT5_to_8GT6,A-B,A-B,1.47,0.0,1.74
+6NT5_to_8FLM,A-B,C-D,1.81,172.9,3.5
