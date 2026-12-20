@@ -25,7 +25,6 @@ This repository integrates monomeric AlphaFold DB (`AF-Q86WV6-F1`, v6) and Alpha
 │   ├── phase2/       # Superposition, Shrake-Rupley dBSA, contact rewiring, FoldX 5 outputs
 │   └── phase3/       # Ensembl exon/NMD, ClinVar/HPO, gnomAD v4.1, GTEx v8, Master Tables 1-2
 ├── scripts/          # End-to-end analysis, FoldX parsing, Matplotlib & PyMOL scripts (01-11)
-├── figures/
-│   ├── pymol/        # Individual 3D panels and STING1_Figure2_master.pse
-│   └── Figure1-3.*   # Publication-ready PNG and PDF figures
-└── manuscript/       # Markdown draft, LuaLaTeX source, and compiled Research Article PDF
+└── figures/
+    ├── pymol/        # Individual 3D panels and STING1_Figure2_master.pse
+    └── Figure1-3.*   # Publication-ready PNG and PDF figures
